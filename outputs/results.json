@@ -1,0 +1,226 @@
+{
+  "A_worked_examples": [
+    {
+      "example": "text, 250 fresh in + 150 out",
+      "computed": 0.00059406,
+      "stated": 0.00059,
+      "stated_digits": 5,
+      "agrees": true
+    },
+    {
+      "example": "text, 250 cached in + 150 out",
+      "computed": 0.00035124,
+      "stated": 0.00035,
+      "stated_digits": 5,
+      "agrees": true
+    },
+    {
+      "example": "image 1024x1024, steps=15, metered",
+      "computed": 0.0415236096,
+      "stated": 0.0415,
+      "stated_digits": 4,
+      "agrees": true
+    },
+    {
+      "example": "image 1024x1024, total",
+      "computed": 0.0515236096,
+      "stated": 0.052,
+      "stated_digits": 3,
+      "agrees": true
+    },
+    {
+      "example": "audio 10 s, metered",
+      "computed": 0.000333,
+      "stated": 0.00033,
+      "stated_digits": 5,
+      "agrees": true
+    },
+    {
+      "example": "audio 10 s, total",
+      "computed": 0.010333,
+      "stated": 0.01,
+      "stated_digits": 3,
+      "agrees": true
+    },
+    {
+      "example": "video 512x512, 5 s, steps=20, fps=16, metered",
+      "computed": 2.11340832,
+      "stated": 2.113,
+      "stated_digits": 3,
+      "agrees": true
+    },
+    {
+      "example": "video 512x512, 5 s, total",
+      "computed": 2.21340832,
+      "stated": 2.21,
+      "stated_digits": 2,
+      "agrees": true
+    }
+  ],
+  "A2_derived_fee_facts": {
+    "image_floor_binds_below_pixels": 12626.26263,
+    "image_floor_binds_below_side_px_square": 112.3666437,
+    "http_bytes_to_double_base_fee": 28571428.57,
+    "audio_floor_binds_below_seconds": 3.003003003
+  },
+  "B_block_time_conflict": {
+    "measured_ms_per_block": 166.0,
+    "seconds_by_block_time": {
+      "SPC budget (500 blocks)": {
+        "350 ms (Quick Start, line 44)": 175.0,
+        "200 ms (Execution Models, line 98)": 100.0,
+        "150 ms (Execution Models, line 98)": 75.0,
+        "measured on chain 784 (200,000-block span)": 83.0075
+      },
+      "heartbeat interval (2,000 blocks)": {
+        "350 ms (Quick Start, line 44)": 700.0,
+        "200 ms (Execution Models, line 98)": 400.0,
+        "150 ms (Execution Models, line 98)": 300.0,
+        "measured on chain 784 (200,000-block span)": 332.03
+      },
+      "max scheduled lifespan (10,000 blocks)": {
+        "350 ms (Quick Start, line 44)": 3500.0,
+        "200 ms (Execution Models, line 98)": 2000.0,
+        "150 ms (Execution Models, line 98)": 1500.0,
+        "measured on chain 784 (200,000-block span)": 1660.15
+      },
+      "revival cooldown (10,000 blocks)": {
+        "350 ms (Quick Start, line 44)": 3500.0,
+        "200 ms (Execution Models, line 98)": 2000.0,
+        "150 ms (Execution Models, line 98)": 1500.0,
+        "measured on chain 784 (200,000-block span)": 1660.15
+      },
+      "phase-two deadline cap (70,000 blocks)": {
+        "350 ms (Quick Start, line 44)": 24500.0,
+        "200 ms (Execution Models, line 98)": 14000.0,
+        "150 ms (Execution Models, line 98)": 10500.0,
+        "measured on chain 784 (200,000-block span)": 11621.05
+      }
+    },
+    "spc_budget_seconds_stated": [
+      75,
+      100
+    ],
+    "spc_budget_seconds_at_350ms": 175.0,
+    "spc_350_inside_stated_window": false,
+    "spc_budget_seconds_at_measured": 83.01,
+    "spc_measured_inside_stated_window": true,
+    "stated_window_implies_ms_per_block": [
+      150.0,
+      200.0
+    ],
+    "measured_inside_150_200_ms": true,
+    "quickstart_350_over_measured": 2.108,
+    "max_lifespan_minutes_at_350ms": 58.33,
+    "max_lifespan_minutes_at_measured": 27.67
+  },
+  "C_scheduler": {
+    "example_lifespan_blocks": 1180,
+    "example_within_10000_bound": true,
+    "example_resident_blocks_current_to_expiry": 1190,
+    "example_residency_fee_ritual": 0.0119,
+    "example_residency_in_text_example_fees": 20.03164664,
+    "max_residency_fee_ritual_10000_blocks": 0.1,
+    "max_frequency_for_256_calls_at_ttl30": 39,
+    "cap_256_with_example_frequency_50_lifespan": 12780,
+    "cap_256_with_example_frequency_50_within_bound": false,
+    "residency_floor_for_one_always_resident_call": {
+      "350 ms": {
+        "blocks_per_day": 246857.1,
+        "min_residency_ritual_per_day": 2.469
+      },
+      "200 ms": {
+        "blocks_per_day": 432000.0,
+        "min_residency_ritual_per_day": 4.32
+      },
+      "150 ms": {
+        "blocks_per_day": 576000.0,
+        "min_residency_ritual_per_day": 5.76
+      },
+      "measured": {
+        "blocks_per_day": 520434.9,
+        "min_residency_ritual_per_day": 5.204
+      }
+    }
+  },
+  "D_escrow": {
+    "assumption": "reserve = base + max_sequence_tokens * rate with max_sequence_tokens = 1M (docs line 187); docs line 697 does not give the registry value",
+    "reserve_ritual_all_output": 2.1584005,
+    "reserve_ritual_all_fresh_input": 1.0792005,
+    "reserve_over_example_fee": 3633.303875,
+    "example_deposit_ritual": 0.01,
+    "deposit_covers_reserve": false,
+    "max_sequence_tokens_a_0.01_deposit_can_reserve_as_output": 4632,
+    "max_sequence_tokens_a_0.01_deposit_can_reserve_as_input": 9265,
+    "concurrent_max_reserve_jobs_per_100_ritual": 46
+  },
+  "E_counts": {
+    "precompiles_sync_plus_async": 15,
+    "precompiles_stated_total": 15,
+    "sums_to_total": true,
+    "block_validity_conjuncts_in_formula": 6,
+    "block_validity_conjuncts_in_subtitle": 6,
+    "block_validity_conjuncts_in_sentence": 5
+  },
+  "F_error_fee": {
+    "seed": 784,
+    "profiles_are_assumptions": true,
+    "breakeven_output_tokens_no_prompt": 4632,
+    "breakeven_output_tokens_250_fresh_in": 4507,
+    "error_fee_over_docs_example_fee": 16.83,
+    "by_profile": {
+      "docs example (fixed 250 in / 150 out)": {
+        "requests": 1,
+        "mean_honest_fee": 0.00059406,
+        "share_requests_where_error_fee_exceeds_honest_fee": 1.0,
+        "mean_extra_revenue_per_request_if_erroring_on_those": 0.00940594,
+        "error_always_revenue_over_honest_revenue": 16.83,
+        "breakeven_penalty_ritual_by_detection_prob": {
+          "0.01": 0.940594,
+          "0.1": 0.0940594,
+          "0.5": 0.0188119,
+          "1.0": 0.00940594
+        }
+      },
+      "chat (lognormal, median 400 in / 200 out)": {
+        "requests": 100000,
+        "mean_honest_fee": 0.00129699,
+        "share_requests_where_error_fee_exceeds_honest_fee": 0.9993,
+        "mean_extra_revenue_per_request_if_erroring_on_those": 0.00870452,
+        "error_always_revenue_over_honest_revenue": 7.71,
+        "breakeven_penalty_ritual_by_detection_prob": {
+          "0.01": 0.870452,
+          "0.1": 0.0870452,
+          "0.5": 0.017409,
+          "1.0": 0.00870452
+        }
+      },
+      "RAG (lognormal, median 6k in / 400 out, 50% cached)": {
+        "requests": 100000,
+        "mean_honest_fee": 0.00610339,
+        "share_requests_where_error_fee_exceeds_honest_fee": 0.8624,
+        "mean_extra_revenue_per_request_if_erroring_on_those": 0.00461539,
+        "error_always_revenue_over_honest_revenue": 1.638,
+        "breakeven_penalty_ritual_by_detection_prob": {
+          "0.01": 0.461539,
+          "0.1": 0.0461539,
+          "0.5": 0.00923077,
+          "1.0": 0.00461539
+        }
+      },
+      "long-context (lognormal, median 60k in / 1k out, 70% cached)": {
+        "requests": 100000,
+        "mean_honest_fee": 0.0360267,
+        "share_requests_where_error_fee_exceeds_honest_fee": 0.0739,
+        "mean_extra_revenue_per_request_if_erroring_on_those": 0.000167297,
+        "error_always_revenue_over_honest_revenue": 0.2776,
+        "breakeven_penalty_ritual_by_detection_prob": {
+          "0.01": 0.0167297,
+          "0.1": 0.00167297,
+          "0.5": 0.000334593,
+          "1.0": 0.000167297
+        }
+      }
+    }
+  }
+}
