@@ -1,0 +1,18 @@
+{
+  "rpc": "https://rpc.ritualfoundation.org",
+  "chain_id": 784,
+  "read_at_utc": "2026-11-27T21:25:35Z",
+  "blocks": [
+    {
+      "number": 49068933,
+      "timestamp": 1795781535
+    },
+    {
+      "number": 49268933,
+      "timestamp": 1795814738
+    }
+  ],
+  "block_span": 200000,
+  "seconds_span": 33203,
+  "ms_per_block": 166.0
+}
