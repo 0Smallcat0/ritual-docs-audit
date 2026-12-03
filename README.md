@@ -6,7 +6,7 @@
 Do the fee formulas, escrow rules and scheduler limits in Ritual Chain's public docs (https://docs.ritualfoundation.org/, snapshot of 2026-11-28) reproduce their own worked examples and agree with each other, and what do they imply for cost and incentives?
 
 ## Method
-Every number is transcribed once in `ritualaudit/params.py` with its source line; the provenance tests re-open the docs and fail if a cited line no longer holds the value. `audit.py` evaluates the formulas; `errorfee.py` runs a seeded (784) simulation of an executor that answers cheap requests with `hasError=true`; `probe_rpc.py` reads two block timestamps (read-only RPC; the record is in `measurements/`). Standard library only. `llms-full:N` is line N of Ritual's plain-text docs mirror `https://docs.ritualfoundation.org/llms-full.txt`, fetched by `fetch_sources.py` and pinned by SHA-256 (the text is Ritual's and is not copied here).
+Every number is transcribed once in `ritualaudit/params.py` with its source line; the provenance tests read the pinned 2026-11-28 snapshot and fail if a cited line does not hold the value. `audit.py` evaluates the formulas; `errorfee.py` runs a seeded (784) simulation of an executor that answers cheap requests with `hasError=true`; `probe_rpc.py` reads two block timestamps (read-only RPC; the record is in `measurements/`). Standard library only. `llms-full:N` is line N of Ritual's plain-text docs mirror `https://docs.ritualfoundation.org/llms-full.txt`, fetched by `fetch_sources.py` and pinned by SHA-256 (the text is Ritual's and is not copied here).
 
 ## Results (all from `outputs/results.json`)
 | # | Result | Section |
